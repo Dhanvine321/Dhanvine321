@@ -1,108 +1,111 @@
-<div align="center">
-
-# Dhanvine Rameshkumar
-
-### AI Researcher | Full-Stack Developer | Scientific Machine Learning
-
-<img src="https://readme-typing-svg.herokuapp.com?lines=Generative+AI+for+Scientific+Systems;Physics-Informed+Machine+Learning;Inverse+Design+in+Photonics;Neural+Simulation+Surrogates" />
-
-</div>
-
----
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,cpp,git,linux" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07061a,55:1b1745,100:3b1680&height=220&section=header&text=Rameshkumar%20Dhanvine&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=generative%20AI%20%C2%B7%20computer%20vision%20%C2%B7%20LLMs&descSize=17&descAlignY=60&descAlign=50&animation=fadeIn" width="100%" alt="Rameshkumar Dhanvine · generative AI · computer vision · LLMs" />
 </p>
 
----
-
-## Research Focus
-
-I work on machine learning systems that learn and generate structure in physical and scientific domains.
-
-- Machine learning for scientific discovery
-- Generative AI systems
-- Applied artificial intelligence
-- Retrieval-augmented scientific reasoning systems
-- Generative models for inverse design problems
-- Physics-informed neural networks
-
----
-
-## Selected Projects
-
-### Metasurface Inverse Design System (ISEF Project)
-
-AI system that maps electromagnetic spectral responses ↔ nanostructure geometries.
-
-- Novel Conditional generative model for structured design generation  
-- CNN-based forward surrogate for fast physics approximation  
-- Closed-loop simulation validation (EM solvers)
-- Enables inverse design of optical / photonic devices  
-
-📌 Domain: computational photonics + generative design
-
----
-
-### Neural Surrogate for Electromagnetic Simulation
-
-Deep learning replacement for computationally expensive physics solvers.
-
-- Input: binary metasurface geometry (2D structure)
-- Output: 301-point spectral response curve
-- Learns mapping from structure → physical behavior
-- Enables fast design iteration cycles
-
-📌 Goal: replace iterative EM simulation loops with neural inference
-
----
-
-### Retrieval-Augmented Scientific Systems
-
-Structured LLM systems for domain-specific scientific reasoning.
-
-- Retrieval over technical corpora
-- Embedding-based semantic search
-- Context-grounded generation pipeline
-- Applied to engineering and research documents
-
----
-
-## Technical Stack
-
-**Machine Learning**
-- PyTorch | TensorFlow | Numpy | Pandas | Scikit-learn | Hugging Face Transformers | LangChain | LangGraph | etc
-
-**Web Development**
-- React | Vue.js | Tailwind CSS | Next.js | MongoDB | Flask/FastAPI Backend | etc
-
-**Engineering**
-- Python | FastAPI | NumPy | SciPy | C++ | etc
-
-**Scientific Computing**
-- Electromagnetic simulation of wave and photonic systems (FDTD, COMSOL, Meep)
-- Numerical modeling of physical systems using discretized PDE solvers
-
----
-
-## GitHub Analytics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhanvine321&show_icons=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhanvine321" height="165"/>
+  <a href="https://www.linkedin.com/in/dhanvine-rameshkumar"><img src="https://img.shields.io/badge/LinkedIn-dhanvine--rameshkumar-1b1745?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=07061a" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Singapore-1b1745?style=for-the-badge&labelColor=07061a" />
+  <img src="https://img.shields.io/badge/Regeneron%20ISEF-2025%20Finalist-7c3aed?style=for-the-badge&labelColor=07061a" />
 </p>
 
----
+<br/>
 
-## Contact
+### About
 
-- LinkedIn: https://linkedin.com/in/dhanvine-rameshkumar
-- Email: rdhanvine321@gmail.com
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=100000&color=C4B5FD&vCenter=true&repeat=false&width=520&height=36&lines=Hey%2C+I%27m+Dhanvine." alt="Hey, I'm Dhanvine." />
 
----
+I'm based in Singapore, and I like building anything tech, especially AI. These days that mostly means generative models for vision (diffusion, GANs) and LLMs.
 
-<div align="center">
+<br/>
 
-> Building AI systems that model and generate physical reality.
+### Tools
 
-</div>
+<table>
+  <tr>
+    <td width="28%"><b>AI / ML</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="36" /><br/>
+      <img src="https://img.shields.io/badge/NumPy-1b1745?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pandas-1b1745?style=flat-square&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/Hugging%20Face-1b1745?style=flat-square&logo=huggingface&logoColor=FFD21E" />
+      <img src="https://img.shields.io/badge/LangChain-1b1745?style=flat-square&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/LangGraph-1b1745?style=flat-square&logo=langgraph&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Web & cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,vue,nextjs,tailwind,mongodb,flask,fastapi,aws" height="36" /></td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Languages</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,cpp,latex" height="36" /><br/>
+      <img src="https://img.shields.io/badge/SciPy-1b1745?style=flat-square&logo=scipy&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Scientific computing</b></td>
+    <td>Electromagnetic and photonic simulation (FDTD, COMSOL, Meep)<br/>Numerical modelling of physical systems with discretised PDE solvers</td>
+  </tr>
+</table>
+
+<br/>
+
+### Recent featured projects
+
+<table>
+  <tr>
+    <td width="28%" valign="top">
+      <b><a href="#">METAGEN</a></b><br/><br/>
+      <img src="https://img.shields.io/badge/SSEF%202025-Gold-a78bfa?style=flat-square&labelColor=07061a" /><br/>
+      <img src="https://img.shields.io/badge/ISEF%202025-Special%20Awards-a78bfa?style=flat-square&labelColor=07061a" />
+    </td>
+    <td valign="top">
+      A novel conditional generative model (FiLM-conditioned Wasserstein GAN) that produces metasurface designs for flat optics from a target spectral response, with a CNN surrogate model for fast evaluation and a RAG-based assistant.<br/><br/>
+      <code>PyTorch</code> <code>NumPy</code> <code>Streamlit</code> <code>LangChain</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <b><a href="https://devpost.com/software/bralliant">Brailliant</a></b><br/>
+      <sub><a href="https://github.com/Dhanvine321/What-The-Hack-2026-Project">repo</a> · <a href="https://devpost.com/software/bralliant">devpost</a></sub><br/><br/>
+      <img src="https://img.shields.io/badge/SUTD%20What%20The%20Hack-Winner-a78bfa?style=flat-square&labelColor=07061a" />
+    </td>
+    <td valign="top">
+      A braille tutor for blind and visually impaired children. Touch-sensing braille tiles connect to an AI voice tutor that sets challenges, explains mistakes using dot positions, and adapts to the letters a child confuses most.<br/><br/>
+      <code>ESP32-S3</code> <code>C++</code> <code>Python</code> <code>React</code> <code>LLM-based TTS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <b><a href="https://github.com/Dhanvine321/Disease-Predictor-AI-Website">Disease Predictor</a></b><br/><br/>
+      <img src="https://img.shields.io/badge/AI%20Intel%20Global%20Creators-2023-a78bfa?style=flat-square&labelColor=07061a" />
+    </td>
+    <td valign="top">
+      A web app that ranks likely diseases from a user's symptoms using a neural network trained on 132 symptoms across 42 diseases. Built for the AI Intel Global Creators Competition 2023.<br/><br/>
+      <code>TensorFlow</code> <code>Streamlit</code>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Highlights
+
+- Regeneron ISEF 2025 finalist, with special awards from AAAI and the King Abdulaziz & Companions Foundation
+- SSEF 2025 Gold Award
+- Lee Kuan Yew Award for Mathematics & Science 2026
+- Winner, SUTD What The Hack 2026 (Human-Centered AI)
+- Co-founder and president of the TJC Computing & AI Club (Hack Club at TJC)
+
+<br/>
+
+### Contributions
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanvine321&bg_color=07061a&color=c4b5fd&line=7c3aed&point=e9d5ff&area=true&area_color=7c3aed&hide_border=true&radius=8&custom_title=Contributions%20over%20the%20last%2030%20days" width="100%" alt="contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1680,45:1b1745,100:07061a&height=110&section=footer" width="100%" alt="" />
+</p>
