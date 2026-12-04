@@ -12,7 +12,7 @@
 
 ### About
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=100000&color=C4B5FD&vCenter=true&repeat=false&width=520&height=36&lines=Hey%2C+I%27m+Dhanvine." alt="Hey, I'm Dhanvine." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=1800&pause=3500&color=C4B5FD&vCenter=true&width=520&height=36&lines=Hey%2C+I%27m+Dhanvine." alt="Hey, I'm Dhanvine." />
 
 I'm based in Singapore, and I like building anything tech, especially AI. These days that mostly means generative models for vision (diffusion, GANs) and LLMs.
 
@@ -96,15 +96,9 @@ I'm based in Singapore, and I like building anything tech, especially AI. These 
 - SSEF 2025 Gold Award
 - Lee Kuan Yew Award for Mathematics & Science 2026
 - Winner, SUTD What The Hack 2026 (Human-Centered AI)
-- Co-founder and president of the TJC Computing & AI Club (Hack Club at TJC)
+- Co-founder & president of TJC Computing & AI Club (Hack Club at TJC), 2024–2025
 
 <br/>
-
-### Contributions
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanvine321&bg_color=07061a&color=c4b5fd&line=7c3aed&point=e9d5ff&area=true&area_color=7c3aed&hide_border=true&radius=8&custom_title=Contributions%20over%20the%20last%2030%20days" width="100%" alt="contribution graph" />
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1680,45:1b1745,100:07061a&height=110&section=footer" width="100%" alt="" />
