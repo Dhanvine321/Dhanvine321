@@ -1,25 +1,25 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07061a,55:1b1745,100:3b1680&height=220&section=header&text=Rameshkumar%20Dhanvine&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=generative%20AI%20%C2%B7%20computer%20vision%20%C2%B7%20LLMs&descSize=17&descAlignY=60&descAlign=50&animation=fadeIn" width="100%" alt="Rameshkumar Dhanvine · generative AI · computer vision · LLMs" />
 </p>
-
+ 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhanvine-rameshkumar"><img src="https://img.shields.io/badge/LinkedIn-dhanvine--rameshkumar-1b1745?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=07061a" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Singapore-1b1745?style=for-the-badge&labelColor=07061a" />
   <img src="https://img.shields.io/badge/Regeneron%20ISEF-2025%20Finalist-7c3aed?style=for-the-badge&labelColor=07061a" />
 </p>
-
+ 
 <br/>
-
+ 
 ### About
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=1800&pause=3500&color=C4B5FD&vCenter=true&width=520&height=36&lines=Hey%2C+I%27m+Dhanvine." alt="Hey, I'm Dhanvine." />
-
+ 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=1800&pause=1000&color=C4B5FD&vCenter=true&repeat=false&width=520&height=36&lines=Hey%2C+I%27m+Dhanvine." alt="Hey, I'm Dhanvine." />
+ 
 I'm based in Singapore, and I like building anything tech, especially AI. These days that mostly means generative models for vision (diffusion, GANs) and LLMs.
-
+ 
 <br/>
-
+ 
 ### Tools
-
+ 
 <table>
   <tr>
     <td width="28%"><b>AI / ML</b></td>
@@ -48,11 +48,11 @@ I'm based in Singapore, and I like building anything tech, especially AI. These 
     <td>Electromagnetic and photonic simulation (FDTD, COMSOL, Meep)<br/>Numerical modelling of physical systems with discretised PDE solvers</td>
   </tr>
 </table>
-
+ 
 <br/>
-
+ 
 ### Recent featured projects
-
+ 
 <table>
   <tr>
     <td width="28%" valign="top">
@@ -87,19 +87,20 @@ I'm based in Singapore, and I like building anything tech, especially AI. These 
     </td>
   </tr>
 </table>
-
+ 
 <br/>
-
+ 
 ### Highlights
-
+ 
 - Regeneron ISEF 2025 finalist, with special awards from AAAI and the King Abdulaziz & Companions Foundation
 - SSEF 2025 Gold Award
 - Lee Kuan Yew Award for Mathematics & Science 2026
 - Winner, SUTD What The Hack 2026 (Human-Centered AI)
 - Co-founder & president of TJC Computing & AI Club (Hack Club at TJC), 2024–2025
-
+ 
 <br/>
-
+ 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1680,45:1b1745,100:07061a&height=110&section=footer" width="100%" alt="" />
 </p>
+ 
