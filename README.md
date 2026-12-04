@@ -11,10 +11,11 @@
 <br/>
  
 ### About
- 
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=1800&pause=1000&color=C4B5FD&vCenter=true&repeat=false&width=520&height=36&lines=Hey%2C+I%27m+Dhanvine." alt="Hey, I'm Dhanvine." />
  
 I'm based in Singapore, and I like building anything tech, especially AI. These days that mostly means generative models for vision (diffusion, GANs) and LLMs.
+
  
 <br/>
  
