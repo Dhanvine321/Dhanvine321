@@ -1,11 +1,10 @@
 <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07061a,55:1b1745,100:3b1680&height=220&section=header&text=Rameshkumar%20Dhanvine&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=generative%20AI%20%7C%20computer%20vision%20%7C%20LLMs&descSize=17&descAlignY=60&descAlign=50&animation=fadeIn" width="100%" alt="Rameshkumar Dhanvine | generative AI | computer vision | LLMs" /> </p>
- 
 <p align="center">
   <a href="https://www.linkedin.com/in/dhanvine-rameshkumar"><img src="https://img.shields.io/badge/LinkedIn-dhanvine--rameshkumar-1b1745?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=07061a" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Singapore-1b1745?style=for-the-badge&labelColor=07061a" />
   <img src="https://img.shields.io/badge/Regeneron%20ISEF-2025%20Finalist-7c3aed?style=for-the-badge&labelColor=07061a" />
 </p>
- 
+
 <br/>
  
 ### About
