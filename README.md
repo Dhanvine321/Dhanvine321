@@ -54,7 +54,7 @@ I'm based in Singapore, and I like building anything tech, especially AI. These 
 <table>
   <tr>
     <td width="28%" valign="top">
-      <b><a href="#">METAGEN</a></b><br/><br/>
+      <b><a href="https://isef.net/project/ebed024-fully-ai-driven-framework-for-designing-metalenses">METAGEN</a></b><br/><br/>
       <img src="https://img.shields.io/badge/SSEF%202025-Gold-a78bfa?style=flat-square&labelColor=07061a" /><br/>
       <img src="https://img.shields.io/badge/ISEF%202025-Special%20Awards-a78bfa?style=flat-square&labelColor=07061a" />
     </td>
