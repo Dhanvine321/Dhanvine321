@@ -76,6 +76,17 @@ I'm based in Singapore, and I like building anything tech, especially AI. These 
   </tr>
   <tr>
     <td width="28%" valign="top">
+      <b><a href="https://github.com/Dhanvine321/anchor-tikz">anchor-tikz</a></b><br/>
+      <sub><a href="https://github.com/Dhanvine321/anchor-tikz">repo</a> · <a href="https://tikz-ui.vercel.app">live app</a></sub><br/><br/>
+      <img src="https://img.shields.io/badge/Open%20source-MIT-a78bfa?style=flat-square&labelColor=07061a" />
+    </td>
+    <td valign="top">
+      A free, open-source visual editor for TikZ. Drag objects on a canvas and it writes clean, relative TikZ (like <code>right=1.5cm of a</code>) instead of absolute coordinates, patching your source so comments and formatting survive.<br/><br/>
+      <code>TypeScript</code> <code>Next.js</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
       <b><a href="https://github.com/Dhanvine321/Disease-Predictor-AI-Website">Disease Predictor</a></b><br/><br/>
       <img src="https://img.shields.io/badge/AI%20Intel%20Global%20Creators-2023-a78bfa?style=flat-square&labelColor=07061a" />
     </td>
@@ -101,4 +112,3 @@ I'm based in Singapore, and I like building anything tech, especially AI. These 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1680,45:1b1745,100:07061a&height=110&section=footer" width="100%" alt="" />
 </p>
- 
