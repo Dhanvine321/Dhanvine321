@@ -76,7 +76,7 @@ I'm based in Singapore, and I like building anything tech, especially AI. These 
   </tr>
   <tr>
     <td width="28%" valign="top">
-      <b><a href="https://github.com/Dhanvine321/anchor-tikz">anchor-tikz</a></b><br/>
+      <b><a href="https://github.com/Dhanvine321/anchor-tikz">Anchor</a></b><br/>
       <sub><a href="https://github.com/Dhanvine321/anchor-tikz">repo</a> · <a href="https://tikz-ui.vercel.app">live app</a></sub><br/><br/>
       <img src="https://img.shields.io/badge/Open%20source-MIT-a78bfa?style=flat-square&labelColor=07061a" />
     </td>
